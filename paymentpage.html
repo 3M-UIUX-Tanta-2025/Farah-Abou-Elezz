@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen font-sans">
+  <!-- Sidebar -->
+  <div class="flex">
+    <aside class="w-64 bg-white shadow-md p-6">
+      <h2 class="text-2xl font-bold text-gray-800 mb-8">Dashboard</h2>
+      <ul class="space-y-4">
+        <li><a href="#" class="text-gray-600 hover:text-black">Customers</a></li>
+        <li><a href="#" class="text-gray-600 hover:text-black">Drivers</a></li>
+        <li><a href="#" class="font-semibold text-blue-600">Payments</a></li>
+        <li><a href="#" class="text-gray-600 hover:text-black">Reports</a></li>
+        <li><a href="#" class="text-gray-600 hover:text-black">Settings</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-8">
+      <!-- Header -->
+      <div class="flex items-center justify-between mb-8">
+        <h1 class="text-3xl font-bold text-gray-800">Payments Overview</h1>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+          + New Transaction
+        </button>
+      </div>
+
+      <!-- Cards Section -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h3 class="text-gray-500 text-sm">Total Revenue</h3>
+          <p class="text-3xl font-bold text-gray-800 mt-2">$24,580</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h3 class="text-gray-500 text-sm">Successful Payments</h3>
+          <p class="text-3xl font-bold text-green-600 mt-2">1,245</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h3 class="text-gray-500 text-sm">Pending Payments</h3>
+          <p class="text-3xl font-bold text-yellow-500 mt-2">87</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h3 class="text-gray-500 text-sm">Failed Payments</h3>
+          <p class="text-3xl font-bold text-red-500 mt-2">34</p>
+        </div>
+      </div>
+
+      <!-- Recent Transactions Table -->
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h2 class="text-xl font-semibold text-gray-800 mb-4">Recent Transactions</h2>
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-gray-100 text-gray-600 text-sm">
+              <th class="p-3">Transaction ID</th>
+              <th class="p-3">Customer</th>
+              <th class="p-3">Amount</th>
+              <th class="p-3">Method</th>
+              <th class="p-3">Status</th>
+              <th class="p-3">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b hover:bg-gray-50">
+              <td class="p-3">#TXN-2025-001</td>
+              <td class="p-3">John Carter</td>
+              <td class="p-3">$120.00</td>
+              <td class="p-3">Credit Card</td>
+              <td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-sm">Success</span></td>
+              <td class="p-3">Oct 10, 2025</td>
+            </tr>
+            <tr class="border-b hover:bg-gray-50">
+              <td class="p-3">#TXN-2025-002</td>
+              <td class="p-3">Sara Hassan</td>
+              <td class="p-3">$75.50</td>
+              <td class="p-3">PayPal</td>
+              <td class="p-3"><span class="bg-yellow-100 text-yellow-700 px-2 py-1 rounded-full text-sm">Pending</span></td>
+              <td class="p-3">Oct 9, 2025</td>
+            </tr>
+            <tr class="hover:bg-gray-50">
+              <td class="p-3">#TXN-2025-003</td>
+              <td class="p-3">Michael Evans</td>
+              <td class="p-3">$210.00</td>
+              <td class="p-3">Bank Transfer</td>
+              <td class="p-3"><span class="bg-red-100 text-red-700 px-2 py-1 rounded-full text-sm">Failed</span></td>
+              <td class="p-3">Oct 8, 2025</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

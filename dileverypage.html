@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delivery Drivers Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 min-h-screen flex">
+
+  <!-- Sidebar -->
+  <aside class="w-64 bg-white shadow-md p-6 hidden md:block">
+    <h2 class="text-xl font-bold mb-6">Dashboard</h2>
+    <nav class="space-y-3">
+      <a href="#" class="block text-gray-700 hover:text-black">🏠 Overview</a>
+      <a href="#" class="block text-gray-700 hover:text-black">👥 Customers</a>
+      <a href="#" class="block text-blue-600 font-semibold">🚚 Delivery Drivers</a>
+      <a href="#" class="block text-gray-700 hover:text-black">📦 Orders</a>
+      <a href="#" class="block text-gray-700 hover:text-black">🛍️ Products</a>
+      <a href="#" class="block text-gray-700 hover:text-black">⚙️ Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 p-6 md:p-8">
+
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8">
+      <h1 class="text-2xl font-semibold">Delivery Drivers</h1>
+      <div class="flex items-center gap-3 w-full md:w-auto">
+        <div class="relative flex-1 md:flex-none">
+          <input
+            type="text"
+            placeholder="Search drivers..."
+            class="pl-8 pr-3 py-2 w-full rounded-md border border-gray-300 focus:outline-none focus:ring-1 focus:ring-blue-400"
+          />
+          <span class="absolute left-2 top-2.5 text-gray-400">🔍</span>
+        </div>
+        <button class="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md">
+          ➕ Add Driver
+        </button>
+        <span class="text-gray-600 text-xl">🔔</span>
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="flex flex-col md:flex-row justify-between gap-3 mb-4">
+      <select class="border border-gray-300 rounded-md px-3 py-2">
+        <option>All Status</option>
+        <option>Available</option>
+        <option>Busy</option>
+        <option>Off Duty</option>
+      </select>
+      <select class="border border-gray-300 rounded-md px-3 py-2">
+        <option>Sort by: Rating</option>
+        <option>Most Deliveries</option>
+        <option>Least Deliveries</option>
+      </select>
+    </div>
+
+    <!-- Table -->
+    <div class="bg-white rounded-lg shadow-sm overflow-x-auto">
+      <table class="w-full text-left border-collapse">
+        <thead class="bg-gray-100 text-gray-700">
+          <tr>
+            <th class="p-3">#</th>
+            <th class="p-3">Driver Name</th>
+            <th class="p-3">Phone</th>
+            <th class="p-3">Region</th>
+            <th class="p-3">Status</th>
+            <th class="p-3">Daily Deliveries</th>
+            <th class="p-3">Rating ⭐</th>
+            <th class="p-3 text-center">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t hover:bg-gray-50">
+            <td class="p-3">1</td>
+            <td class="p-3 font-medium">Ahmed Kamal</td>
+            <td class="p-3">+20 100 234 5678</td>
+            <td class="p-3">Nasr City, Cairo</td>
+            <td class="p-3">
+              <span class="bg-green-100 text-green-600 text-sm px-2 py-1 rounded-full">Available</span>
+            </td>
+            <td class="p-3">15</td>
+            <td class="p-3">4.8</td>
+            <td class="p-3 text-center">✏️ <span class="mx-2">|</span> 🗑️</td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="p-3">2</td>
+            <td class="p-3 font-medium">Mohamed Samir</td>
+            <td class="p-3">+20 111 567 3321</td>
+            <td class="p-3">Alexandria</td>
+            <td class="p-3">
+              <span class="bg-yellow-100 text-yellow-600 text-sm px-2 py-1 rounded-full">Busy</span>
+            </td>
+            <td class="p-3">10</td>
+            <td class="p-3">4.3</td>
+            <td class="p-3 text-center">✏️ <span class="mx-2">|</span> 🗑️</td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="p-3">3</td>
+            <td class="p-3 font-medium">Ali Mahmoud</td>
+            <td class="p-3">+20 122 888 9911</td>
+            <td class="p-3">6th October, Giza</td>
+            <td class="p-3">
+              <span class="bg-red-100 text-red-600 text-sm px-2 py-1 rounded-full">Off Duty</span>
+            </td>
+            <td class="p-3">6</td>
+            <td class="p-3">3.9</td>
+            <td class="p-3 text-center">✏️ <span class="mx-2">|</span> 🗑️</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Pagination -->
+    <div class="flex justify-end mt-4 gap-2">
+      <button class="border border-gray-300 px-3 py-1 rounded-md hover:bg-gray-100">Prev</button>
+      <button class="bg-blue-600 text-white px-3 py-1 rounded-md">1</button>
+      <button class="border border-gray-300 px-3 py-1 rounded-md hover:bg-gray-100">2</button>
+      <button class="border border-gray-300 px-3 py-1 rounded-md hover:bg-gray-100">Next</button>
+    </div>
+  </main>
+
+</body>
+</html>
